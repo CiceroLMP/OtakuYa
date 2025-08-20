@@ -1,0 +1,487 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Sanchez", serif;
+  }
+  
+  #aaa {
+    height: 5vh;
+    width: 10%;
+    background-color: black;
+  }
+  
+  body {
+    width: 100%;
+    height: 100vh;
+    background-color: #F6EDED;
+  }
+  
+  header {
+    height: 8vh;
+    width: 100%;
+  }
+  
+  #menu {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    margin-left: 2.5%;
+    gap: 15px;
+  }
+  
+  #menuImg {
+    height: 61px;
+    width: 61px;
+    position: absolute;
+    z-index: 96;
+    margin-left: 2%;
+    margin-top: 0.5%;
+  }
+  
+  /*INICIO MENU*/
+  #menuAside {
+    position: fixed;
+    left: -30%;
+    height: 100%;
+    width: 30%;
+    background-color: #130913;
+    z-index: 97;
+    transition: 1s;
+  }
+  
+  #checkMenu {
+    position: absolute;
+    height: 44px;
+    width: 57px;
+    opacity: 0;
+    z-index: 99;
+    cursor: pointer;
+    margin-left: 2.1%;
+    margin-top: 1%;
+  }
+  
+  #checkMenu:checked {
+    position: fixed;
+  }
+  
+  #checkMenu:checked~#menuAside {
+    left: 0;
+  }
+  
+  #close {
+    position: absolute;
+    left: 8%;
+    top: 1.2%;
+  }
+  
+  #close svg {
+    height: 61px;
+    fill: #D5CACA;
+  }
+  
+  #user {
+    position: absolute;
+    right: 8%;
+    top: 1.2%;
+  }
+  
+  #user svg {
+    height: 61px;
+    fill: #D5CACA;
+  }
+  
+  #pages {
+    height: 50vh;
+    width: 70%;
+    position: absolute;
+    top: 20%;
+    left: 15%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+  }
+  
+  #pages a {
+    text-decoration: none;
+    color: white;
+    font-size: 35px;
+  }
+  
+  #socials {
+    position: absolute;
+    width: 55%;
+    top: 70%;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-between;
+    left: 22.5%;
+  }
+  
+  #socials svg {
+    height: 50px;
+    fill: white;
+  }
+  
+  #rights {
+    width: 100%;
+    position: absolute;
+    bottom: 1%;
+    color: white;
+    text-align: center;
+  }
+  
+  /*FIM MENU*/
+
+  #home {
+    color: #44165E;
+    font-size: 25px;
+    border-bottom: 3px solid #430B4E;
+    position: absolute;
+    right: 48%;
+    text-align: center;
+    top: 3%;
+  }
+  
+  #logo {
+    position: absolute;
+    right: 0%;
+    top: -2%;
+  }
+
+  #text {
+    font-size: 18px;
+    color: #430B4E;
+    margin: 4% 0% 0% 1%;
+}
+
+#subText {
+    display: inline-block; 
+    margin-top: 10px;
+    border-top: 1px solid black;
+    padding-top: 10px; 
+}
+
+  #contactGrid {
+    margin-top: 8%;
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: repeat(3, 1fr);
+
+    height: 35vh;
+    column-gap: 20px;
+    font-size: 30px;
+    color: #44165E;
+    text-align: center;
+
+    svg{
+      height: 70px;
+      fill: #430B4E;
+      margin-top: 5%;
+    }
+
+    div{
+      background-color: #D9D9D9;
+      border-radius: 20px;
+    }
+
+    button{
+      padding: 15px 20px 15px 20px;
+      font-size: 20px;
+      color: #430B4E;
+      background-color: #C0C0C0;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.5s;
+    }
+
+    span{
+      font-size: 18px;
+    }
+
+    p{
+      margin-top: 10%;
+    }
+
+  }
+
+  #contactGrid button:hover {
+    background-color: #A0A0A0;
+  }
+
+  .online{
+    color: green;
+  }
+
+  #forms {
+    margin-top: 2%;
+    padding: 20px;
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    
+    ::placeholder{
+      color: #44165E;
+    }
+  }
+  
+  #contactForm {
+    width: 60%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .formsRow {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .formsGroup {
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+  }
+  
+  label {
+    font-size: 15px;
+    margin-bottom: 5px;
+    color: #44165E;
+  }
+  
+  input, textarea {
+    height: 40px;
+    padding: 8px 10px;
+    font-size: 16px;
+    border: 1px solid #430B4E;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s ease;
+    color: #44165E;
+  }
+  
+  textarea {
+    height: 15vh;
+  }
+
+  
+  #sendBtn {
+    background-color: #C0C0C0;
+    color: #430B4E;
+    font-size: 18px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  #sendBtn:hover{
+    background-color: #A0A0A0;
+  }
+
+  footer {
+    margin-top: 3%;
+    height: auto;
+    width: 100%;
+    background-color: #1F0F1F;
+    padding: 20px 0;
+  }
+  
+  #signUp {
+    display: flex;
+    height: auto;
+    align-items: center;
+    margin-left: 5px;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .textContainer {
+    width: 22%;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+  }
+  
+  .textContainer input {
+    width: 100%;
+    height: 5vh;
+    margin-top: 20px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 0 10px;
+    color: #44165E;
+    background-color: #D9D9D9;
+    border-radius: 5px;
+  }
+  
+  .textContainer button {
+    height: 4vh;
+    width: 30%;
+    margin-top: 20px;
+    font-size: 15px;
+    color: #44165E;
+    background-color: #D9D9D9;
+    border: none;
+    transition: 0.5s;
+    border-radius: 5px;
+  }
+  
+  button:hover {
+    cursor: pointer;
+    background-color: #9c9797;
+  }
+  
+  #description {
+    width: 56%;
+    height: 100%;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  #descSocials {
+    margin-top: 60px;
+  }
+  
+  #socialIcons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 10px;
+  }
+  
+  #socialIcons svg {
+    fill: white;
+    height: 40px;
+    cursor: pointer;
+  }
+
+  /* RESPONSIVIDADE */
+@media (max-width: 550px) {
+
+
+  #home{
+    margin-right: -12%;
+  }
+
+  #menuAside {
+    width: 100%;
+    left: -100%;
+  }
+
+  #logo{
+    opacity: 0;
+  }
+
+  #contactGrid {
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-columns: 1fr;
+    height: auto;
+    row-gap: 20px;
+  }
+
+  #contactForm {
+    width: 90%;
+    padding: 15px;
+  }
+  .formsRow {
+    flex-direction: column;
+  }
+  input, textarea {
+    font-size: 14px;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 5%;
+  }
+
+  #signUp {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .textContainer, #description {
+    width: 90%;
+  }
+
+  
+}
+
+/* TABLET - 551px até 1100px */
+@media (min-width: 551px) and (max-width: 1100px) {
+
+  #home{
+    margin-right: -5%;
+  }
+
+  #menuAside{
+    width: 60%;
+    left: -60%;
+  }
+
+  #logo{
+    opacity: 0;
+  }
+
+  #contactGrid {
+    grid-template-columns: repeat(2, 1fr);
+    height: auto;
+    row-gap: 20px;
+  }
+
+  #contactGrid div:nth-child(3) {
+    grid-column: span 2;
+    justify-self: center;
+    width: 50%; 
+  }
+
+  #contactForm {
+    margin-top: 5%;
+      width: 80%;
+      padding: 20px;
+    }
+    .formsRow {
+      flex-direction: column;
+      gap: 20px;
+    }
+    input, textarea {
+      font-size: 15px;
+    }
+    
+    textarea{
+      width: 100%;
+    }
+
+  footer{
+    margin-top: 4%;
+  }
+
+  .textContainer {
+    width: 40%;
+  }
+
+  #description {
+    width: 50%;
+  }
+
+  #footLogo{
+    position: relative;
+    left: 25%;
+  }
+}
